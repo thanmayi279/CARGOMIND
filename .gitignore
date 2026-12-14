@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+models/*.joblib
+models/test_predictions.csv
+*.log
+.venv/
+venv/
+.idea/
+.vscode/
+.streamlit/secrets.toml
